@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-lemaistre1565",
+  "source_url": "https://archive.org/details/jeanlemaistre1565recueilbnfbtv1b10548047t",
+  "object": {
+    "title": "Recueil de plusieurs pièces de pourtraittures, tres-utiles & necessaires généralement a tous orfevres, tailleurs, graveurs, damasquineurs, sculpteurs, paintres, brodeurs, tapissiers, tissotiers, couturiers, lingieres & autres",
+    "publisher": "Jean Le Maistre and Antoine Voulant",
+    "place": "Lyon",
+    "year": "1565",
+    "holder": "Bibliothèque nationale de France",
+    "accession": "Gallica btv1b10548047t"
+  },
+  "overview": {
+    "catalogue_note": "Counted white-line plates n52 to n63 read (bands of birds, beasts, knots). Plates n11 to n50 are a coarse grid with an ornament in each cell (not a 0/1 chart, not read). Alphabets n16 and n51 filed on Stafróf. n64 to n68 are goldsmith ornaments."
+  },
+  "dataset_catalogue": {
+    "code": "lemaistre1565",
+    "title": "Recueil de plusieurs pièces de pourtraittures, tres-utiles & necessaires généralement a tous orfevres, tailleurs, graveurs, damasquineurs, sculpteurs, paintres, brodeurs, tapissiers, tissotiers, couturiers, lingieres & autres",
+    "author": "",
+    "publisher": "Jean Le Maistre and Antoine Voulant",
+    "place": "Lyon",
+    "country": "France",
+    "year": "1565",
+    "year_note": "",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "Bibliothèque nationale de France",
+    "holder_place": "Paris",
+    "accession": "Gallica btv1b10548047t",
+    "record_url": "https://archive.org/details/jeanlemaistre1565recueilbnfbtv1b10548047t",
+    "rights": "Public domain work (1565); Gallica scan terms (free non-commercial reuse)",
+    "rights_source": "BnF Gallica conditions of use; archive.org copy lists CC BY-NC-SA 4.0; only extracted grids are published",
+    "images": "75",
+    "chart_plates": "",
+    "notes": "Counted white-line plates n52 to n63 read (bands of birds, beasts, knots). Plates n11 to n50 are a coarse grid with an ornament in each cell (not a 0/1 chart, not read). Alphabets n16 and n51 filed on Stafróf. n64 to n68 are goldsmith ornaments.",
+    "lat": "45.764",
+    "lon": "4.8357",
+    "status": "partly digitised (17 charts)",
+    "first_edition": "1565",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/jeanlemaistre1565recueilbnfbtv1b10548047t",
+      "role": "Source record for this copy"
+    },
+    {
+      "url": "https://archive.org/metadata/jeanlemaistre1565recueilbnfbtv1b10548047t",
+      "role": "Archive item metadata"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}
