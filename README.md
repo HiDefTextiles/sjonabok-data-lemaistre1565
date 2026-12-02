@@ -2,11 +2,11 @@
 
 This draft contains 17 existing Sjónabók grids. The chart ledger contains 0 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://hideftextiles.github.io/sjonabok-data-lemaistre1565/)
+- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-lemaistre1565/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/jeanlemaistre1565recueilbnfbtv1b10548047t)
 
-The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
+The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
 
 Counted white-line plates n52 to n63 read (bands of birds, beasts, knots). Plates n11 to n50 are a coarse grid with an ornament in each cell (not a 0/1 chart, not read). Alphabets n16 and n51 filed on Stafróf. n64 to n68 are goldsmith ornaments.
 
