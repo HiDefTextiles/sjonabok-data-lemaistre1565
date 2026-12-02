@@ -2,7 +2,7 @@
 
 This draft contains 17 existing Sjónabók grids. The chart ledger contains 0 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-lemaistre1565/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-lemaistre1565/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/jeanlemaistre1565recueilbnfbtv1b10548047t)
 
